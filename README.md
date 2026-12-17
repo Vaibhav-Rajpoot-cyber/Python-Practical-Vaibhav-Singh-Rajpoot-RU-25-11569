@@ -1,1 +1,14 @@
-# Python-Practical-Vaibhav-Singh-Rajpoot-RU-25-11569
+# Python Programming Practical
+
+Name: Vaibhav Singh Rajpoot
+Roll Number: RU-25-11569
+
+## Questions Attempted
+
+| Unit | Questions |
+|------|-----------|
+| Unit 1 | Q1.1, Q1.3 |
+| Unit 2 | Q2.2, Q2.3 |
+| Unit 3 | Q3.1, Q3.2 |
+| Unit 4 | Q4.1, Q4.2 |
+| Unit 5 | Q5.1, Q5.2 |
